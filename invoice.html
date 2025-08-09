@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Invoice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Struk Pembelian</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Produk</a>
+    <a href="transaksi.html">Transaksi</a>
+    <a href="invoice.html">Invoice</a>
+    <a href="kontak.html">Kontak Kami</a>
+    <a href="tentang.html">Tentang</a>
+  </nav>
+
+  <main class="content">
+    <h2>Detail Transaksi</h2>
+    <p><strong>Nama:</strong> <span id="outNama"></span></p>
+    <p><strong>Email:</strong> <span id="outEmail"></span></p>
+    <p><strong>Produk:</strong> <span id="outProduk"></span></p>
+    <p><strong>Jumlah:</strong> <span id="outJumlah"></span></p>
+    <p><strong>Total:</strong> <span id="outTotal"></span></p>
+  </main>
+
+  <script>
+    const nama = localStorage.getItem('nama');
+    const email = localStorage.getItem('email');
+    const produk = localStorage.getItem('produk');
+    const jumlah = parseInt(localStorage.getItem('jumlah'));
+    
+    let harga = 0;
+    if (produk === 'Website') harga = 1000000;
+    else if (produk === 'Desain') harga = 500000;
+
+    const total = harga * jumlah;
+
+    document.getElementById('outNama').textContent = nama;
+    document.getElementById('outEmail').textContent = email;
+    document.getElementById('outProduk').textContent = produk;
+    document.getElementById('outJumlah').textContent = jumlah;
+    document.getElementById('outTotal').textContent = "Rp " + total.toLocaleString();
+  </script>
+</body>
+</html>

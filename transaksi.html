@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Transaksi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Formulir Transaksi</h1>
+    <marquee>Isi data dengan benar ya broo</marquee>
+  </header>
+
+  <nav>
+    <a href="index.html">Produk</a>
+    <a href="transaksi.html">Transaksi</a>
+    <a href="invoice.html">Invoice</a>
+    <a href="kontak.html">Kontak Kami</a>
+    <a href="tentang.html">Tentang</a>
+  </nav>
+
+  <main class="content">
+    <form id="formTransaksi">
+      <label>Nama Lengkap:</label><br>
+      <input type="text" id="nama" required><br><br>
+
+      <label>Email:</label><br>
+      <input type="email" id="email" required><br><br>
+
+      <label>Produk/Jasa:</label><br>
+      <select id="produk">
+        <option value="Website">Pembuatan Website</option>
+        <option value="Desain">Desain UI/UX</option>
+      </select><br><br>
+
+      <label>Jumlah:</label><br>
+      <input type="number" id="jumlah" min="1" required><br><br>
+
+      <button type="submit">Checkout</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
